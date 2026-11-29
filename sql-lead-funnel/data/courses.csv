@@ -1,0 +1,9 @@
+course_id,course_name,category,fee,duration_months
+1,Data Science & AI Program,Data & AI,89999,9
+2,Data Analytics & BI Program,Data & AI,54999,6
+3,Business Analytics Bootcamp,Business,39999,4
+4,GenAI & Agentic AI Program,Data & AI,99999,6
+5,Full Stack Web Development,Software,69999,8
+6,DevOps & Cloud Engineering,Software,64999,6
+7,Product Management Essentials,Business,34999,3
+8,SQL & Python Foundations,Foundation,14999,2
